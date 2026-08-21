@@ -1,4 +1,4 @@
-# Auto Analytics Workspace — Python MVP
+# Auto Analytics Workspace — Python MVP link to open this app click or copy paste in browser--> https://business-analytics-tool.streamlit.app/
 
 Auto Analytics is a local-first Streamlit application for uploaded CSV and Excel data. The interface now focuses on four practical areas:
 
