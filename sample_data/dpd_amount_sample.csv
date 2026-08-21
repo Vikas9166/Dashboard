@@ -1,0 +1,25 @@
+Invoice Date,Invoice No,Customer,Region,DPD,Amount,Outstanding Amount,Status
+2026-07-01,INV-1001,Alpha Retail,North,0,45000,0,Paid
+2026-07-02,INV-1002,Bright Energy,West,0,72000,0,Paid
+2026-07-03,INV-1003,City Mart,South,15,38000,12000,Partly Paid
+2026-07-04,INV-1004,Delta Foods,East,30,56000,56000,Overdue
+2026-07-05,INV-1005,Eco Infra,North,45,125000,75000,Partly Paid
+2026-07-06,INV-1006,Fresh Bazaar,West,60,89000,89000,Overdue
+2026-07-07,INV-1007,Green Hospitality,South,90,147000,147000,Critical
+2026-07-08,INV-1008,Horizon Buildcon,East,120,210000,210000,Critical
+2026-07-09,INV-1009,Indus Mobility,North,0,67000,0,Paid
+2026-07-10,INV-1010,Jupiter Stores,West,15,43000,18000,Partly Paid
+2026-07-11,INV-1011,Kaveri Projects,South,30,98000,98000,Overdue
+2026-07-12,INV-1012,Lotus Retail,East,45,52000,52000,Overdue
+2026-07-13,INV-1013,Metro Foods,North,60,76000,76000,Overdue
+2026-07-14,INV-1014,Nova Infra,West,90,165000,165000,Critical
+2026-07-15,INV-1015,Orbit Fuel,South,120,245000,245000,Critical
+2026-07-16,INV-1016,Prime Hotels,East,0,34000,0,Paid
+2026-07-17,INV-1017,Quick Charge,North,15,81000,31000,Partly Paid
+2026-07-18,INV-1018,Reliance Partner,West,30,119000,119000,Overdue
+2026-07-19,INV-1019,Sunrise Foods,South,45,63000,63000,Overdue
+2026-07-20,INV-1020,Trinity Projects,East,60,132000,132000,Overdue
+2026-07-21,INV-1021,Urban Retail,North,90,94000,94000,Critical
+2026-07-22,INV-1022,Vertex Hotels,West,120,188000,188000,Critical
+2026-07-23,INV-1023,Windmill Infra,South,0,57000,0,Paid
+2026-07-24,INV-1024,Xpress Mobility,East,30,74000,74000,Overdue

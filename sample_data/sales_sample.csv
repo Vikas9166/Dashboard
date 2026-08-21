@@ -1,0 +1,41 @@
+Order Date,Region,Product Category,Customer,Quantity,Unit Price,Revenue,Cost,Delivery Days,Status
+2026-01-03,North,Signage,Alpha Retail,12,"₹4,500","₹54,000",38000,7,Completed
+2026-01-08,West,Solar,Bright Energy,8,"₹12,000","₹96,000",71000,12,Completed
+2026-01-14,South,Signage,City Mart,15,"₹4,200","₹63,000",44500,8,Completed
+2026-01-22,East,Maintenance,Delta Foods,5,"₹8,500","₹42,500",29000,5,Completed
+2026-01-28, North ,Solar,Eco Infra,10,"₹11,500","₹115,000",84000,14,Completed
+2026-02-02,West,Signage,Fresh Bazaar,20,"₹4,100","₹82,000",57000,9,Completed
+2026-02-09,South,Maintenance,Green Hospitality,6,"₹8,200","₹49,200",33000,6,Completed
+2026-02-15,East,Solar,Horizon Buildcon,9,"₹12,500","₹112,500",82000,16,Delayed
+2026-02-21,North,Signage,Indus Mobility,18,"₹4,600","₹82,800",59000,8,Completed
+2026-02-27,West,Maintenance,Jupiter Stores,7,"₹7,900","₹55,300",37000,7,Completed
+2026-03-04,South,Solar,Kaveri Projects,11,"₹11,800","₹129,800",94000,13,Completed
+2026-03-10,East,Signage,Lotus Retail,24,"₹4,000","₹96,000",67500,10,Completed
+2026-03-16,North,Maintenance,Metro Foods,8,"₹8,100","₹64,800",42000,6,Completed
+2026-03-21,West,Solar,Nova Infra,12,"₹12,200","₹146,400",106000,15,Delayed
+2026-03-29,South,Signage,Orbit Fuel,22,"₹4,500","₹99,000",70000,9,Completed
+2026-04-03,East,Maintenance,Prime Hotels,9,"₹8,400","₹75,600",51000,8,Completed
+2026-04-08,North,Solar,Quick Charge,14,"₹11,900","₹166,600",119000,17,Delayed
+2026-04-14,West,Signage,Reliance Partner,26,"₹4,300","₹111,800",79000,11,Completed
+2026-04-20,South,Maintenance,Sunrise Foods,10,"₹8,000","₹80,000",53500,7,Completed
+2026-04-26,East,Solar,Trinity Projects,15,"₹12,400","₹186,000",135000,18,Delayed
+2026-05-02,North,Signage,Urban Retail,30,"₹4,200","₹126,000",88000,10,Completed
+2026-05-07,West,Maintenance,Vertex Hotels,11,"₹8,300","₹91,300",61000,8,Completed
+2026-05-13,South,Solar,Windmill Infra,16,"₹12,100","₹193,600",139000,16,Completed
+2026-05-19,East,Signage,Xpress Mobility,28,"₹4,400","₹123,200",86000,12,Completed
+2026-05-25,North,Maintenance,Yash Foods,12,"₹8,200","₹98,400",65500,9,Completed
+2026-06-01,West,Solar,Zenith Buildcon,18,"₹12,300","₹221,400",158000,19,Delayed
+2026-06-06,South,Signage,Alpha Retail,32,"₹4,100","₹131,200",93000,11,Completed
+2026-06-12,East,Maintenance,Bright Energy,,"₹8,500",N/A,69000,,Completed
+2026-06-18,North,Solar,City Mart,20,"₹12,000","₹240,000",171000,18,Delayed
+2026-06-23,West,Signage,Delta Foods,35,"₹4,300","₹150,500",106000,13,Completed
+2026-06-28,South,,Eco Infra,14,"₹8,400","₹117,600",78000,10,Completed
+2026-07-04,East,Solar,Fresh Bazaar,22,"₹12,200","₹268,400",190000,20,Delayed
+2026-07-09,North,Signage,Green Hospitality,38,"₹4,500","₹171,000",121000,12,Completed
+2026-07-15,West,Maintenance,Horizon Buildcon,15,"₹8,300","₹124,500",83000,9,Completed
+2026-07-20,South,Solar,Indus Mobility,25,"₹12,500","₹312,500",225000,21,Delayed
+2026-07-27,East,Signage,Jupiter Stores,40,"₹4,600","₹184,000",130000,14,Completed
+2026-08-02,North,Solar,Strategic Mega Client,60,"₹14,167","₹850,000",610000,26,Delayed
+2026-08-08,West,Maintenance,Kaveri Projects,2,"₹8,100",-500,12000,5,Returned
+2026-08-12,South,Signage,Lotus Retail,42,"₹4,400","₹184,800",131000,13,Completed
+2026-08-12,South,Signage,Lotus Retail,42,"₹4,400","₹184,800",131000,13,Completed
